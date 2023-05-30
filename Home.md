@@ -44,6 +44,7 @@
 * 2000-2100:
 1. wash plates
 1. clean dining table & kitchen
+1. other general cleaning
 
 * 2100-2130:
 1. prepare milk bottles and school bags
