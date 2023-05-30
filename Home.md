@@ -16,40 +16,42 @@
 1. clean toilets
 
 * 1230-1400:
-cook lunch
-rest
+1. cook lunch
+1. rest
 
 * 1400-1500:
-fold clothes
+1. fold clothes
 
 * 1500-1600:
-iron clothes
+1. iron clothes
 
 * 1600-1630:
-tea break and rest
+1. tea break and rest
 
 * 1630-1730:
-cook dinner
+1. cook dinner
 
 * 1730-1800:
-fetch kids at lobby
+1. fetch kids at lobby
 
 * 1800-1900:
-look after kids
+1. look after kids
 
 * 1900-2000:
-dinner
+1. dinner
 
 * 2000-2100:
-wash plates and clean dining & kitchen
+1. wash plates
+1. clean dining & kitchen
 
 * 2100-2130:
-prepare milk bottles and school bags
+1. prepare milk bottles and school bags
 
-*2130-2200:
-wind down and light cleaning
+* 2130-2200:
+1. wind down and light cleaning
 
-* 2200: sleep
+* 2200: 
+1. sleep
 
 
  
