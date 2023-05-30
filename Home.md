@@ -3,17 +3,17 @@
 1. wash and sterilize milk bottles
 
 * 0730-0900:
-eat breakfast
-clean kitchen
+1. eat breakfast
+1. clean kitchen
 
 * 0900-1100:
-wash adult clothes (mon,wed,fri) / wash baby clothes (tues,thurs,sat)
-tidy the house (toys, dining table, living room, bed room)
-vacuum and mop
+1. wash adult clothes (mon,wed,fri) / wash baby clothes (tues,thurs,sat)
+1. tidy the house (toys, dining table, living room, bed room)
+1. vacuum and mop
 
 * 1100-1230:
-dry clothes in dryer
-clean toilets
+1. dry clothes in dryer
+1. clean toilets
 
 * 1230-1400:
 cook lunch
