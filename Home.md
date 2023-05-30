@@ -40,10 +40,10 @@ look after kids
 * 1900-2000:
 dinner
 
-*2000-2100:
+* 2000-2100:
 wash plates and clean dining & kitchen
 
-*2100-2130:
+* 2100-2130:
 wind down and rest
 
 * 2200: sleep
