@@ -6,27 +6,25 @@
 * 0700-0800:
 1. eat breakfast
 
-* 0800-1100:
+* 0800-1200:
 1. clean kitchen 
 1. wash baby clothes (mon,wed,fri) / wash adult clothes (tues,thurs,sat)
 1. tidy the house (toys, dining table, living room, bed room)
 1. vacuum and mop
+1. clean toilets
+1. dry clothes in dryer
 1. other general cleaning
 
-* 1100-1230:
-1. dry clothes in dryer
-1. clean toilets
+* 1200-1300:
+1. lunch
 
-* 1230-1400:
-1. cook lunch
+* 1300-1400:
 1. wash up/rest
 
-* 1400-1500:
+* 1400-1600:
 1. fold clothes
-1. organize wardrobes
-
-* 1500-1600:
 1. iron clothes
+1. organize wardrobes
 
 * 1600-1630:
 1. tea break and rest
