@@ -56,7 +56,7 @@
 
 * Weekend:
 1. change bedsheets
-1. clean windows
+1. clean windows, interior only
 
 * To note:
 1. CCTV locations
