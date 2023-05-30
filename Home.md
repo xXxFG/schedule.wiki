@@ -3,8 +3,10 @@
 1. prepare uniform and schoolbags
 1. wash and sterilize milk bottles
 
-* 0700-0830:
+* 0700-0800:
 1. eat breakfast
+
+* 0800-0900:
 1. clean kitchen 
 
 * 0830-1100:
