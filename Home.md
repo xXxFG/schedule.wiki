@@ -1,4 +1,4 @@
-* 0600-0700: 
+## * 0600-0700: 
 1. wake up/wash up
 1. prepare uniform and schoolbags
 1. wash and sterilize milk bottles
