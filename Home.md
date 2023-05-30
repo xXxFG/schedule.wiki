@@ -53,7 +53,7 @@
 * 2200: 
 1. sleep
 
-*Weekend:
+* Weekend:
 1. change bedsheets
 
 
