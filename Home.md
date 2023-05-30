@@ -58,8 +58,10 @@
 1. change bedsheets
 1. clean windows
 
-*To note:
+* To note:
 1. CCTV locations
+1. Phone usage is only during rest time
+
 
 
 
