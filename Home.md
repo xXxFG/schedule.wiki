@@ -7,7 +7,7 @@
 1. clean kitchen
 
 * 0900-1100:
-1. wash adult clothes (mon,wed,fri) / wash baby clothes (tues,thurs,sat)
+1. wash baby clothes (mon,wed,fri) / wash adult clothes (tues,thurs,sat)
 1. tidy the house (toys, dining table, living room, bed room)
 1. vacuum and mop
 
