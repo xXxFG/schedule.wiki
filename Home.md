@@ -6,10 +6,8 @@
 * 0700-0800:
 1. eat breakfast
 
-* 0800-0900:
+* 0800-1100:
 1. clean kitchen 
-
-* 0830-1100:
 1. wash baby clothes (mon,wed,fri) / wash adult clothes (tues,thurs,sat)
 1. tidy the house (toys, dining table, living room, bed room)
 1. vacuum and mop
