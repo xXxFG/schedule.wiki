@@ -1,5 +1,6 @@
 * 0600-0730: 
-1. wake up/wash up
+1. wake up/wash up/shower
+1. prepare uniform and schoolbags
 1. wash and sterilize milk bottles
 
 * 0730-0900:
@@ -50,7 +51,7 @@
 1. prepare milk bottles and school bags
 
 * 2130-2200:
-1. light cleaning
+1. wash up/shower
 
 * 2200: 
 1. sleep
