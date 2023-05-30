@@ -1,6 +1,6 @@
 * 0600-0730: 
-wake up/wash up
-wash and sterilize milk bottles
+1. wake up/wash up
+1. wash and sterilize milk bottles
 
 * 0730-0900:
 eat breakfast
@@ -44,7 +44,10 @@ dinner
 wash plates and clean dining & kitchen
 
 * 2100-2130:
-wind down and rest
+prepare milk bottles and school bags
+
+*2130-2200:
+wind down and light cleaning
 
 * 2200: sleep
 
