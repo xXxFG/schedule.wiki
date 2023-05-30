@@ -58,5 +58,8 @@
 1. change bedsheets
 1. clean windows
 
+*To note:
+1. CCTV locations
+
 
 
