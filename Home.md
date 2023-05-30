@@ -1,28 +1,55 @@
-* 0600-0700: 
-wake up
-wash milk bottles
+* 0600-0730: 
+wake up/wash up
+wash and sterilize milk bottles
 
-* 0700-0800:
+* 0730-0900:
 eat breakfast
+clean kitchen
 
-* 0800-1000:
+* 0900-1100:
 wash adult clothes (mon,wed,fri) / wash baby clothes (tues,thurs,sat)
-tidy the house (toys, dining table, room)
+tidy the house (toys, dining table, living room, bed room)
 vacuum and mop
 
-* 1000-1130:
+* 1100-1230:
 dry clothes in dryer
 clean toilets
 
-* 1130-1300:
+* 1230-1400:
 cook lunch
 rest
 
-* 1300-1430:
+* 1400-1500:
 fold clothes
 
-* 1430-1600:
+* 1500-1600:
 iron clothes
+
+* 1600-1630:
+tea break and rest
+
+* 1630-1730:
+cook dinner
+
+* 1730-1800:
+fetch kids at lobby
+
+* 1800-1900:
+look after kids
+
+* 1900-2000:
+dinner
+
+*2000-2100:
+wash plates and clean dining & kitchen
+
+*2100-2130:
+wind down and rest
+
+* 2200: sleep
+
+
+ 
 
 
 
