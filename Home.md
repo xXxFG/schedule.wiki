@@ -1,13 +1,13 @@
-* 0600-0730: 
-1. wake up/wash up/shower
+* 0600-0700: 
+1. wake up/wash up
 1. prepare uniform and schoolbags
 1. wash and sterilize milk bottles
 
-* 0730-0900:
+* 0700-0830:
 1. eat breakfast
-1. clean kitchen stove
+1. clean kitchen 
 
-* 0900-1100:
+* 0830-1100:
 1. wash baby clothes (mon,wed,fri) / wash adult clothes (tues,thurs,sat)
 1. tidy the house (toys, dining table, living room, bed room)
 1. vacuum and mop
@@ -19,7 +19,7 @@
 
 * 1230-1400:
 1. cook lunch
-1. rest
+1. wash up/rest
 
 * 1400-1500:
 1. fold clothes
