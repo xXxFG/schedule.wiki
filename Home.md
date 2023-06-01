@@ -1,5 +1,5 @@
 * Important!
-If you need assistance, can call
+If you need assistance, please call
 1. Madam: 86561957
 1. Sir: 83990989
 
