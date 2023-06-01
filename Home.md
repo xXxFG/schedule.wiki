@@ -1,7 +1,7 @@
 * Important!
-1. If you need assistance, can call
-Madam: 86561957
-Sir: 83990989
+If you need assistance, can call
+1. Madam: 86561957
+1. Sir: 83990989
 
 * 0600-0700: 
 1. Wake up and wash up
